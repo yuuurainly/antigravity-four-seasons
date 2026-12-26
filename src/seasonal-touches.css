@@ -1,0 +1,675 @@
+/* Antigravity Four Seasons — Composer Micro-Landscape Styles
+   Zero <filter> / zero blur; pure CSS @keyframes translate3d + opacity */
+
+.fs-composer-host {
+  position: relative !important;
+  overflow: visible !important;
+  margin-top: 58px !important;
+  transition: margin-top 0.18s ease-out;
+}
+
+.fs-composer-host.fs-composer-host--hidden {
+  margin-top: 0 !important;
+}
+
+.fs-seasonal-strip {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 64px;
+  z-index: 5;
+  background: transparent;
+  pointer-events: none;
+  overflow: visible;
+  user-select: none;
+}
+
+.fs-seasonal-strip[data-hidden="true"] {
+  display: none !important;
+}
+
+/* Subtle icy frost crystal texture inside the composer's top-right & top-left rounded corners */
+.fs-corner-frost {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.fs-corner-frost[data-hidden="true"] {
+  display: none !important;
+}
+
+.fs-frost-tr {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 146px;
+  height: 64px;
+  display: block;
+  opacity: 0.52;
+}
+
+.fs-frost-tl {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 84px;
+  height: 46px;
+  display: block;
+  opacity: 0.22;
+}
+
+/* Summer composer inner-corner micro-texture: faint deep-blue night mist arcs + pinpoint firefly specks */
+.fs-summer-corner-tr {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 58px;
+  height: 50px;
+  display: block;
+  opacity: 0.19;
+}
+
+.fs-summer-corner-tl {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 58px;
+  height: 50px;
+  display: block;
+  opacity: 0.18;
+}
+
+/* Three-zone falling snow stage (zero GPU filter) */
+.fs-snow-zones {
+  position: absolute;
+  inset: -16px 0 6px 0;
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.fs-snow-zone {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.fs-snow-zone--side {
+  width: 168px;
+  flex: 0 0 auto;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 72%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 72%);
+}
+
+.fs-snow-zone--center {
+  flex: 1 1 auto;
+  min-width: 16px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+}
+
+.fs-flake {
+  position: absolute;
+  top: -14px;
+  will-change: transform, opacity;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fs-snowfall-a {
+  0%   { opacity: 0;    transform: translate3d(0, 0, 0); }
+  12%  { opacity: 0.88; }
+  55%  { opacity: 0.76; transform: translate3d(7px, 42px, 0); }
+  88%  { opacity: 0.58; }
+  100% { opacity: 0;    transform: translate3d(-4px, 78px, 0); }
+}
+
+@keyframes fs-snowfall-b {
+  0%   { opacity: 0;    transform: translate3d(0, 0, 0); }
+  14%  { opacity: 0.80; }
+  52%  { opacity: 0.68; transform: translate3d(-8px, 40px, 0); }
+  88%  { opacity: 0.48; }
+  100% { opacity: 0;    transform: translate3d(5px, 78px, 0); }
+}
+
+/* Spring apricot petal tumbling drift (zero filter, pure translate3d + rotateZ + opacity) */
+@keyframes fs-petalfall-a {
+  0%   { opacity: 0;    transform: translate3d(0, 0, 0) rotateZ(-14deg); }
+  12%  { opacity: 0.88; }
+  50%  { opacity: 0.80; transform: translate3d(14px, 40px, 0) rotateZ(72deg); }
+  86%  { opacity: 0.52; }
+  100% { opacity: 0;    transform: translate3d(24px, 80px, 0) rotateZ(156deg); }
+}
+
+@keyframes fs-petalfall-b {
+  0%   { opacity: 0;    transform: translate3d(0, 0, 0) rotateZ(18deg); }
+  14%  { opacity: 0.84; }
+  52%  { opacity: 0.74; transform: translate3d(-12px, 42px, 0) rotateZ(-64deg); }
+  86%  { opacity: 0.46; }
+  100% { opacity: 0;    transform: translate3d(8px, 80px, 0) rotateZ(-148deg); }
+}
+
+/* Autumn maple + ginkgo dual-leaf drift (zero filter, pure translate3d + rotateZ + opacity) */
+@keyframes fs-leaffall-a {
+  0%   { opacity: 0;    transform: translate3d(0, 0, 0) rotateZ(-18deg); }
+  14%  { opacity: 0.86; }
+  52%  { opacity: 0.80; transform: translate3d(16px, 42px, 0) rotateZ(68deg); }
+  86%  { opacity: 0.50; }
+  100% { opacity: 0;    transform: translate3d(26px, 82px, 0) rotateZ(148deg); }
+}
+
+@keyframes fs-leaffall-b {
+  0%   { opacity: 0;    transform: translate3d(0, 0, 0) rotateZ(22deg); }
+  14%  { opacity: 0.82; }
+  50%  { opacity: 0.76; transform: translate3d(-14px, 40px, 0) rotateZ(-62deg); }
+  86%  { opacity: 0.46; }
+  100% { opacity: 0;    transform: translate3d(6px, 82px, 0) rotateZ(-142deg); }
+}
+
+/* Autumn leaf zone masks: smooth fade-in at top 0%->22% eliminates any hard flat clipping edge */
+.fs-seasonal-strip[data-ag-fs-strip="autumn"] .fs-snow-zone--center {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 88%, transparent 100%);
+}
+
+.fs-seasonal-strip[data-ag-fs-strip="autumn"] .fs-snow-zone--side {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 44%, transparent 72%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 44%, transparent 72%);
+}
+
+/* Autumn Oxford fallen-leaf grass strip (natural full brightness, hugs rounded corners) */
+.fs-leaf-cap-img {
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  bottom: -11px;
+  width: calc(100% + 2px);
+  height: 29px;
+  min-height: 29px;
+  max-height: 29px;
+  object-fit: fill;
+  image-rendering: -webkit-optimize-contrast;
+  z-index: 3;
+  pointer-events: none;
+  display: block;
+}
+
+/* Autumn symmetrical margins & subtle ground contact shadow */
+.fs-seasonal-strip[data-ag-fs-strip="autumn"] .fs-group {
+  position: relative;
+}
+
+.fs-seasonal-strip[data-ag-fs-strip="autumn"] .fs-group--left {
+  margin-left: 7px;
+  gap: 6px;
+}
+
+.fs-seasonal-strip[data-ag-fs-strip="autumn"] .fs-group--right {
+  margin-right: 4px;
+  gap: 6px;
+}
+
+.fs-seasonal-strip[data-ag-fs-strip="autumn"] .fs-group::after {
+  content: '';
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  bottom: -3px;
+  height: 6px;
+  background: radial-gradient(ellipse at center, rgba(10, 12, 22, 0.50) 0%, rgba(10, 12, 22, 0.18) 58%, transparent 78%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.fs-sprite--bench    { height: 47px; margin-bottom: -2px; }
+.fs-sprite--pets     { height: 37px; margin-bottom: -2px; }
+.fs-sprite--lamp     { height: 50px; margin-bottom: -2px; position: relative; z-index: 1; }
+.fs-sprite--phonebox { height: 58px; margin-bottom: -2px; }
+
+/* Victorian street lamp warm #FBBF24 incandescent bulb halo (pure radial-gradient, zero filter: blur) */
+.fs-lamp-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-end;
+}
+
+.fs-lamp-wrap::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  width: 28px;
+  height: 28px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(254, 240, 138, 0.58) 0%, rgba(251, 191, 36, 0.28) 42%, rgba(251, 191, 36, 0) 75%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Autumn center-left Royal Mail red postbox (36%, 42px tall for crisp crown detail, auto-hides on narrow composer) */
+.fs-prop--postbox { left: 36%; bottom: 2px; height: 42px; }
+
+.fs-seasonal-strip[data-density="compact"] .fs-prop--postbox {
+  opacity: 0;
+}
+
+/* Autumn gentle muted-gray legibility lift (no card boxes, zero blur; preserves white-vs-gray hierarchy) */
+html[data-ag-fs-season="autumn"] [data-testid="conversation-view"] {
+  --muted-foreground: #C8D1E2;
+}
+
+html[data-ag-fs-season="autumn"] [data-testid="worked-for-collapsible"],
+html[data-ag-fs-season="autumn"] [data-testid="thinking-collapsible-trigger"],
+html[data-ag-fs-season="autumn"] [data-testid="conversation-view"] [class*="text-muted-foreground"] {
+  color: #C8D1E2;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.72);
+}
+
+html[data-ag-fs-season="autumn"] [data-testid="agent-response"],
+html[data-ag-fs-season="autumn"] [data-testid="assistant-message"] {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.58);
+}
+
+html[data-ag-fs-season="autumn"] [data-testid="agent-response"] pre,
+html[data-ag-fs-season="autumn"] [data-testid="agent-response"] pre *,
+html[data-ag-fs-season="autumn"] [data-testid="agent-response"] code,
+html[data-ag-fs-season="autumn"] [data-testid="assistant-message"] pre,
+html[data-ag-fs-season="autumn"] [data-testid="assistant-message"] pre *,
+html[data-ag-fs-season="autumn"] [data-testid="assistant-message"] code {
+  text-shadow: none;
+}
+
+/* Summer Tuscany midsummer firefly wavy float + breathing glow (zero filter: blur, pure translate3d + opacity) */
+@keyframes fs-firefly-a {
+  0%   { opacity: 0;    transform: translate3d(0, 6px, 0); }
+  16%  { opacity: 0.92; transform: translate3d(8px, -10px, 0); }
+  36%  { opacity: 0.26; transform: translate3d(16px, -22px, 0); }
+  58%  { opacity: 0.96; transform: translate3d(6px, -36px, 0); }
+  78%  { opacity: 0.34; transform: translate3d(-6px, -48px, 0); }
+  92%  { opacity: 0.78; transform: translate3d(-2px, -58px, 0); }
+  100% { opacity: 0;    transform: translate3d(4px, -68px, 0); }
+}
+
+@keyframes fs-firefly-b {
+  0%   { opacity: 0;    transform: translate3d(0, 4px, 0); }
+  18%  { opacity: 0.86; transform: translate3d(-10px, -12px, 0); }
+  40%  { opacity: 0.22; transform: translate3d(-18px, -24px, 0); }
+  62%  { opacity: 0.94; transform: translate3d(-6px, -38px, 0); }
+  82%  { opacity: 0.30; transform: translate3d(8px, -50px, 0); }
+  100% { opacity: 0;    transform: translate3d(2px, -66px, 0); }
+}
+
+.fs-firefly {
+  position: absolute;
+  bottom: 4px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #FEF9C3 0%, #FEF08A 28%, rgba(250, 204, 21, 0.42) 56%, rgba(250, 204, 21, 0) 78%);
+  will-change: transform, opacity;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/* Summer firefly zone masks: smooth fade-in at top 0%->22% eliminates hard clipping edge; side zones fade above sprites */
+.fs-seasonal-strip[data-ag-fs-strip="summer"] .fs-snow-zone--center {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 88%, transparent 100%);
+}
+
+.fs-seasonal-strip[data-ag-fs-strip="summer"] .fs-snow-zone--side {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 44%, transparent 72%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 44%, transparent 72%);
+}
+
+/* Summer Tuscany golden wheat & lavender strip (natural brightness 1.0, hugs composer rounded corners) */
+.fs-meadow-cap-img {
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  bottom: -11px;
+  width: calc(100% + 2px);
+  height: 31px;
+  min-height: 31px;
+  max-height: 31px;
+  object-fit: fill;
+  image-rendering: -webkit-optimize-contrast;
+  z-index: 3;
+  pointer-events: none;
+  display: block;
+}
+
+/* Summer symmetrical margins & subtle ground contact shadow (natural brightness 1.0) */
+.fs-seasonal-strip[data-ag-fs-strip="summer"] .fs-group {
+  position: relative;
+}
+
+.fs-seasonal-strip[data-ag-fs-strip="summer"] .fs-group--left {
+  margin-left: 7px;
+  gap: 6px;
+}
+
+.fs-seasonal-strip[data-ag-fs-strip="summer"] .fs-group--right {
+  margin-right: 4px;
+  gap: 7px;
+}
+
+.fs-seasonal-strip[data-ag-fs-strip="summer"] .fs-group::after {
+  content: '';
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  bottom: -3px;
+  height: 6px;
+  background: radial-gradient(ellipse at center, rgba(6, 14, 18, 0.48) 0%, rgba(6, 14, 18, 0.16) 58%, transparent 78%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.fs-sprite--vespa    { height: 47px; margin-bottom: -2px; }
+.fs-sprite--pot-cat  { height: 38px; margin-bottom: -2px; }
+.fs-sprite--fountain { height: 47px; margin-bottom: -2px; }
+.fs-sprite--cypress  { height: 58px; margin-bottom: -2px; }
+
+/* Summer center-left brass firefly lantern (36%, 31px tall, warm radial-gradient halo without blur, auto-hides on narrow composer) */
+.fs-prop-wrap--summer-lantern {
+  position: absolute;
+  left: 36%;
+  bottom: 2px;
+  z-index: 4;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: flex-end;
+  pointer-events: none;
+  opacity: 1;
+  transition: opacity 0.22s ease-out;
+}
+
+.fs-prop-wrap--summer-lantern::before {
+  content: '';
+  position: absolute;
+  top: 52%;
+  left: 50%;
+  width: 34px;
+  height: 34px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(254, 249, 195, 0.56) 0%, rgba(250, 204, 21, 0.26) 44%, rgba(250, 204, 21, 0) 76%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.fs-prop-img--summer-lantern {
+  position: relative;
+  z-index: 1;
+  display: block;
+  height: 31px;
+  width: auto;
+  object-fit: contain;
+}
+
+.fs-seasonal-strip[data-density="compact"] .fs-prop-wrap--summer-lantern {
+  opacity: 0;
+}
+
+/* Summer card-free gentle legibility lift (matches autumn/winter/spring clean floating text, zero boxes, zero blur) */
+html[data-ag-fs-season="summer"] [data-testid="conversation-view"] {
+  --muted-foreground: #C8D6E4;
+}
+
+html[data-ag-fs-season="summer"] [data-testid="worked-for-collapsible"],
+html[data-ag-fs-season="summer"] [data-testid="thinking-collapsible-trigger"],
+html[data-ag-fs-season="summer"] [data-testid="conversation-view"] [class*="text-muted-foreground"] {
+  color: #C8D6E4;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.72);
+}
+
+html[data-ag-fs-season="summer"] [data-testid="agent-response"],
+html[data-ag-fs-season="summer"] [data-testid="assistant-message"] {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.56);
+}
+
+html[data-ag-fs-season="summer"] [data-testid="agent-response"] pre,
+html[data-ag-fs-season="summer"] [data-testid="agent-response"] pre *,
+html[data-ag-fs-season="summer"] [data-testid="agent-response"] code,
+html[data-ag-fs-season="summer"] [data-testid="assistant-message"] pre,
+html[data-ag-fs-season="summer"] [data-testid="assistant-message"] pre *,
+html[data-ag-fs-season="summer"] [data-testid="assistant-message"] code {
+  text-shadow: none;
+}
+
+/* Spring morning-dew wildflower grass strip (twilight-matched lighting, crisp un-squished flowers, hugs composer rounded corners) */
+.fs-grass-cap-img {
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  bottom: -12px;
+  width: calc(100% + 2px);
+  height: 32px;
+  min-height: 32px;
+  max-height: 32px;
+  object-fit: fill;
+  image-rendering: -webkit-optimize-contrast;
+  filter: brightness(0.86) contrast(1.04);
+  z-index: 3;
+  pointer-events: none;
+  display: block;
+}
+
+/* Spring left-edge symmetry (+7px breathing room matching right apricot tree) & soft ground contact shadows */
+.fs-seasonal-strip[data-ag-fs-strip="spring"] .fs-group {
+  position: relative;
+}
+
+.fs-seasonal-strip[data-ag-fs-strip="spring"] .fs-group--left {
+  margin-left: 7px;
+}
+
+.fs-seasonal-strip[data-ag-fs-strip="spring"] .fs-group::after {
+  content: '';
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  bottom: -3px;
+  height: 6px;
+  background: radial-gradient(ellipse at center, rgba(6, 18, 14, 0.44) 0%, rgba(6, 18, 14, 0.16) 58%, transparent 78%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Spring character heights (pedestal bases removed on shepherd/lamb/horse/birdhouse; kept on apricot-tree) */
+.fs-sprite--shepherd     { height: 50px; margin-bottom: -2px; }
+.fs-sprite--lamb         { height: 38px; margin-bottom: -2px; }
+.fs-sprite--horse        { height: 48px; margin-bottom: -2px; }
+.fs-sprite--apricot-tree { height: 58px; margin-bottom: -3px; }
+
+/* Spring center-left mossy birdhouse + blue tit (36%, larger for clear detail, auto-hides on narrow composer) */
+.fs-prop--birdhouse { left: 36%; bottom: 2px; height: 38px; }
+
+.fs-seasonal-strip[data-density="compact"] .fs-prop--birdhouse {
+  opacity: 0;
+}
+
+/* Native-matching Settings > 外观 toggle row injected right below 「季节性点缀」 */
+.fs-settings-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--border, rgba(148, 163, 184, 0.16));
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.fs-settings-row-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.fs-settings-row-title {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: var(--foreground, #F8FAFC);
+}
+
+.fs-settings-row-desc {
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--muted-foreground, rgba(226, 232, 240, 0.65));
+}
+
+.fs-switch {
+  position: relative;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  border: none;
+  padding: 2px;
+  cursor: pointer;
+  background: rgba(148, 163, 184, 0.32);
+  transition: background-color 0.18s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.fs-switch[aria-checked="true"] {
+  background: var(--primary, #38BDF8);
+}
+
+.fs-switch-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  transform: translate3d(0, 0, 0);
+  transition: transform 0.18s ease;
+  pointer-events: none;
+}
+
+.fs-switch[aria-checked="true"] .fs-switch-thumb {
+  transform: translate3d(20px, 0, 0);
+}
+
+.fs-seasonal-strip[data-hidden="true"] {
+  display: none !important;
+}
+
+/* Official-grade organic bumpy snow drift sitting cleanly on top of composer's top edge (inset 13px to hug corner tangents cleanly) */
+.fs-snow-cap-svg {
+  position: absolute;
+  left: 13px;
+  right: 13px;
+  bottom: 0;
+  width: calc(100% - 26px);
+  height: 11px;
+  min-height: 11px;
+  max-height: 11px;
+  z-index: 3;
+  pointer-events: none;
+  display: block;
+}
+
+/* Main character row standing cleanly ON TOP of the bumpy snow ridge */
+.fs-character-row {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  z-index: 4;
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 0 24px;
+  box-sizing: border-box;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.fs-group {
+  display: flex;
+  align-items: flex-end;
+  flex: 0 0 auto;
+  transition: transform 0.2s ease-out;
+}
+
+.fs-group--left  { gap: 5px; transform-origin: left bottom; }
+.fs-group--right { gap: 7px; transform-origin: right bottom; }
+.fs-spacer       { flex: 1 1 auto; min-width: 12px; }
+
+.fs-sprite {
+  display: block;
+  width: auto;
+  object-fit: contain;
+}
+
+.fs-sprite--santa   { height: 50px; }
+.fs-sprite--sleigh  { height: 48px; }
+.fs-sprite--snowman { height: 46px; }
+.fs-sprite--tree    { height: 58px; }
+
+/* Low-profile Hokkaido snowfield ground props */
+.fs-ground-prop {
+  position: absolute;
+  z-index: 4;
+  width: auto;
+  object-fit: contain;
+  pointer-events: none;
+  display: block;
+  transform: translateX(-50%);
+  opacity: 1;
+  transition: opacity 0.22s ease-out;
+}
+
+.fs-prop--lantern { left: 36%; bottom: 2px; height: 24px; }
+.fs-prop--fence   { left: 62%; bottom: 2px; height: 17px; }
+.fs-prop--grass   { left: 76%; bottom: 3px; height: 18px; }
+
+/* Responsive anti-crowding priority fade-out */
+.fs-seasonal-strip[data-density="medium"] .fs-prop--grass,
+.fs-seasonal-strip[data-density="medium"] .fs-prop--fence {
+  opacity: 0;
+}
+
+.fs-seasonal-strip[data-density="compact"] .fs-prop--grass,
+.fs-seasonal-strip[data-density="compact"] .fs-prop--fence,
+.fs-seasonal-strip[data-density="compact"] .fs-prop--lantern {
+  opacity: 0;
+}
+
+@media (max-width: 680px) {
+  .fs-prop--grass,
+  .fs-prop--fence { opacity: 0; }
+}
+
+@media (max-width: 520px) {
+  .fs-prop--lantern { opacity: 0; }
+}
+
+@media (max-width: 480px) {
+  .fs-character-row { padding: 0 18px; }
+  .fs-group--left,
+  .fs-group--right  { transform: scale(0.82); }
+  .fs-snow-zone--side { width: 124px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fs-flake,
+  .fs-firefly {
+    animation: none !important;
+    opacity: 0.35;
+  }
+}

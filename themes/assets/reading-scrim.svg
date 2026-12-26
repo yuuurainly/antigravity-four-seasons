@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="otaru-scrim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#08162B" stop-opacity="0"/>
+      <stop offset="10%" stop-color="#08162B" stop-opacity="0.16"/>
+      <stop offset="22%" stop-color="#08162B" stop-opacity="0.36"/>
+      <stop offset="32%" stop-color="#08162B" stop-opacity="0.46"/>
+      <stop offset="68%" stop-color="#08162B" stop-opacity="0.46"/>
+      <stop offset="78%" stop-color="#08162B" stop-opacity="0.36"/>
+      <stop offset="90%" stop-color="#08162B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#08162B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sf { fill: #F1F5F9; will-change: transform, opacity; }
+    .sf1 { animation: snow-a 15s linear -2s infinite; }
+    .sf2 { animation: snow-b 17s linear -7s infinite; }
+    .sf3 { animation: snow-a 14s linear -10s infinite; }
+    .sf4 { animation: snow-b 18s linear -4s infinite; }
+    .sf5 { animation: snow-a 16s linear -12s infinite; }
+    .sf6 { animation: snow-b 15s linear -1s infinite; }
+    .sf7 { animation: snow-a 18s linear -9s infinite; }
+    @keyframes snow-a {
+      0%   { opacity: 0; transform: translate3d(0, -24px, 0); }
+      10%  { opacity: 0.34; }
+      50%  { opacity: 0.28; transform: translate3d(16px, 410px, 0); }
+      88%  { opacity: 0.24; }
+      100% { opacity: 0; transform: translate3d(-10px, 840px, 0); }
+    }
+    @keyframes snow-b {
+      0%   { opacity: 0; transform: translate3d(0, -24px, 0); }
+      12%  { opacity: 0.28; }
+      50%  { opacity: 0.22; transform: translate3d(-18px, 410px, 0); }
+      88%  { opacity: 0.20; }
+      100% { opacity: 0; transform: translate3d(12px, 840px, 0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sf { animation: none !important; opacity: 0.18; }
+    }
+  </style>
+
+  <!-- Feathered deep twilight reading veil -->
+  <rect width="100" height="100" fill="url(#otaru-scrim)"/>
+
+  <!-- Aspect-ratio-safe nested SVG for 7 subtle falling snow dots (zero filter) -->
+  <svg x="0" y="0" width="100" height="100" viewBox="0 0 800 800" preserveAspectRatio="xMidYMid slice">
+    <circle class="sf sf1" cx="72"  cy="0" r="1.8"/>
+    <circle class="sf sf2" cx="185" cy="0" r="1.4"/>
+    <circle class="sf sf3" cx="310" cy="0" r="2.1"/>
+    <circle class="sf sf4" cx="445" cy="0" r="1.5"/>
+    <circle class="sf sf5" cx="560" cy="0" r="2.0"/>
+    <circle class="sf sf6" cx="675" cy="0" r="1.6"/>
+    <circle class="sf sf7" cx="748" cy="0" r="2.2"/>
+  </svg>
+</svg>

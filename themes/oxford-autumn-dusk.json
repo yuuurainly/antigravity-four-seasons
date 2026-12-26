@@ -1,0 +1,62 @@
+{
+  "id": "oxford-autumn-dusk",
+  "label": "Oxford Autumn Dusk（牛津英伦暮色）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#111626",
+    "foreground": "#FFFFFF",
+    "primary": "#F59E0B",
+    "primaryForeground": "#1F1304",
+    "codeForeground": "#FDE68A",
+    "sidebar": "#0E1320",
+    "sidebarStrong": "#0A0E18",
+    "card": "#171D30DC",
+    "cardStrong": "#121728E8",
+    "homeGlow": "#F59E0B24",
+    "border": "#F59E0B28",
+    "borderStrong": "#F59E0B4A",
+    "cardBorder": "#F59E0B3D",
+    "cardBorderStrong": "#F59E0B6B",
+    "link": "#FBBF24",
+    "success": "#86EFAC",
+    "warning": "#FB923C",
+    "error": "#F87171"
+  },
+  "syntax": {
+    "comment": "#8B95B0",
+    "punctuation": "#A5AEC4",
+    "property": "#FDE68A",
+    "deleted": "#F87171",
+    "inserted": "#86EFAC",
+    "tag": "#F59E0B",
+    "constant": "#FB923C",
+    "number": "#FBBF24",
+    "string": "#FCD34D",
+    "attrName": "#FDBA74",
+    "builtin": "#93C5FD",
+    "operator": "#F59E0B",
+    "variable": "#F1F5F9",
+    "attrValue": "#FDE68A",
+    "keyword": "#F59E0B",
+    "function": "#FDBA74",
+    "className": "#FDE68A",
+    "regex": "#FB7185"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/oxford-autumn-dusk.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/oxford-chat-veiled.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/oxford-reading-scrim.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

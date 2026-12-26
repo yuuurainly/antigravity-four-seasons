@@ -1,0 +1,62 @@
+{
+  "id": "yili-apricot-spring",
+  "label": "Yili Apricot Spring（伊犁杏花沟）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0E1F22",
+    "foreground": "#FFFFFF",
+    "primary": "#F4A6C1",
+    "primaryForeground": "#2D101B",
+    "codeForeground": "#FBCFE8",
+    "sidebar": "#0C1B1E",
+    "sidebarStrong": "#081417",
+    "card": "#12272ADC",
+    "cardStrong": "#0E2023E8",
+    "homeGlow": "#F4A6C126",
+    "border": "#F4A6C12A",
+    "borderStrong": "#F4A6C14D",
+    "cardBorder": "#F4A6C140",
+    "cardBorderStrong": "#F4A6C16E",
+    "link": "#F9A8D4",
+    "success": "#86EFAC",
+    "warning": "#FDE047",
+    "error": "#FB7185"
+  },
+  "syntax": {
+    "comment": "#7FA09E",
+    "punctuation": "#A3B8B6",
+    "property": "#FBCFE8",
+    "deleted": "#FB7185",
+    "inserted": "#86EFAC",
+    "tag": "#F4A6C1",
+    "constant": "#FDE047",
+    "number": "#FDE047",
+    "string": "#BBF7D0",
+    "attrName": "#FDE68A",
+    "builtin": "#93C5FD",
+    "operator": "#F9A8D4",
+    "variable": "#F1F5F9",
+    "attrValue": "#BBF7D0",
+    "keyword": "#F4A6C1",
+    "function": "#FBCFE8",
+    "className": "#A7F3D0",
+    "regex": "#FDBA74"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/yili-apricot-spring.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/yili-chat-veiled.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/yili-reading-scrim.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

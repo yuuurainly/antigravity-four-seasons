@@ -1,0 +1,62 @@
+{
+  "id": "tuscany-summer-night",
+  "label": "Tuscany Summer Night（托斯卡纳仲夏夜）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0C1720",
+    "foreground": "#FFFFFF",
+    "primary": "#34D399",
+    "primaryForeground": "#041E14",
+    "codeForeground": "#FEF08A",
+    "sidebar": "#09131B",
+    "sidebarStrong": "#060D13",
+    "card": "#111D28DC",
+    "cardStrong": "#0D1620E8",
+    "homeGlow": "#34D39924",
+    "border": "#6EE7B728",
+    "borderStrong": "#6EE7B74A",
+    "cardBorder": "#6EE7B73D",
+    "cardBorderStrong": "#6EE7B76B",
+    "link": "#6EE7B7",
+    "success": "#86EFAC",
+    "warning": "#FEF08A",
+    "error": "#F87171"
+  },
+  "syntax": {
+    "comment": "#8DA3B5",
+    "punctuation": "#A8BCCB",
+    "property": "#FEF08A",
+    "deleted": "#F87171",
+    "inserted": "#86EFAC",
+    "tag": "#34D399",
+    "constant": "#FACC15",
+    "number": "#FDE047",
+    "string": "#6EE7B7",
+    "attrName": "#C4B5FD",
+    "builtin": "#93C5FD",
+    "operator": "#34D399",
+    "variable": "#F1F5F9",
+    "attrValue": "#FEF08A",
+    "keyword": "#34D399",
+    "function": "#FDE68A",
+    "className": "#A7F3D0",
+    "regex": "#C4B5FD"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/tuscany-summer-night.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/tuscany-chat-veiled.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/summer-reading-scrim.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

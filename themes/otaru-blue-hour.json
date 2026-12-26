@@ -1,0 +1,62 @@
+{
+  "id": "otaru-blue-hour",
+  "label": "Otaru Blue Hour（小樽雪夜蓝调）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#091629",
+    "foreground": "#FFFFFF",
+    "primary": "#38BDF8",
+    "primaryForeground": "#082F49",
+    "codeForeground": "#7DD3FC",
+    "sidebar": "#0B192C",
+    "sidebarStrong": "#081424",
+    "card": "#142640DC",
+    "cardStrong": "#0F172AE8",
+    "homeGlow": "#38BDF826",
+    "border": "#38BDF82E",
+    "borderStrong": "#38BDF852",
+    "cardBorder": "#38BDF847",
+    "cardBorderStrong": "#38BDF870",
+    "link": "#38BDF8",
+    "success": "#4ADE80",
+    "warning": "#FBBF24",
+    "error": "#FB7185"
+  },
+  "syntax": {
+    "comment": "#7B92B2",
+    "punctuation": "#94A3B8",
+    "property": "#BAE6FD",
+    "deleted": "#FB7185",
+    "inserted": "#4ADE80",
+    "tag": "#38BDF8",
+    "constant": "#FBBF24",
+    "number": "#FBBF24",
+    "string": "#FDE68A",
+    "attrName": "#FCD34D",
+    "builtin": "#60A5FA",
+    "operator": "#67E8F9",
+    "variable": "#E2E8F0",
+    "attrValue": "#FDE68A",
+    "keyword": "#38BDF8",
+    "function": "#7DD3FC",
+    "className": "#93C5FD",
+    "regex": "#F59E0B"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/otaru-blue-hour.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/otaru-chat-veiled.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/reading-scrim.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
